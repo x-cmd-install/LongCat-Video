@@ -29,7 +29,7 @@ Total: **11,099** lines of code across **46** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 9,839 · **Forks**: 1,745 · **Open issues**: 131 · **Contributors**: 8
+- **Stars**: 9,847 · **Forks**: 1,745 · **Open issues**: 131 · **Contributors**: 8
 
 ## Totals (cumulative)
 
@@ -39,12 +39,12 @@ Total: **11,099** lines of code across **46** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 1 | 6 | 1 | 6 | 2 |
-| last60d | 2026-10-03 | 0 | 1 | 7 | 4 | 9 | 3 |
-| 90d | 2026-09-03 | 0 | 1 | 7 | 5 | 11 | 3 |
-| last180d | 2026-06-05 | 0 | 1 | 12 | 9 | 20 | 3 |
-| 360d | 2025-12-07 | 0 | 13 | 18 | 22 | 65 | 34 |
-| last720d | 2024-12-12 | 0 | 14 | 18 | 53 | 78 | 67 |
+| 30d | 2026-11-04 | 0 | 1 | 6 | 1 | 5 | 2 |
+| last60d | 2026-10-05 | 0 | 1 | 7 | 4 | 9 | 3 |
+| 90d | 2026-09-05 | 0 | 1 | 7 | 5 | 11 | 3 |
+| last180d | 2026-06-07 | 0 | 1 | 12 | 9 | 19 | 3 |
+| 360d | 2025-12-09 | 0 | 13 | 18 | 22 | 64 | 34 |
+| last720d | 2024-12-14 | 0 | 14 | 18 | 53 | 78 | 67 |
 
 ## Improve this data
 
@@ -55,4 +55,4 @@ Install metadata for LongCat-Video lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:32:08Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:45:31Z._
